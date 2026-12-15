@@ -62,30 +62,6 @@
     {
         "id": 6,
         "name": "HyperOS 3.0",
-        "version": "3.0.303.0.WOGIDXM",
-        "androidVersion": "16",
-        "date": "2026-09-18",
-        "downloadUrl": "https://bn.d.miui.com/OS3.0.303.0.WOGIDXM/tanzanite_id_global_images_OS3.0.303.0.WOGIDXM_20260918.0000.00_16.0_id_ab70fe2654.tgz",
-        "size": "7.74 GB",
-        "region": "Indonesia",
-        "hyperosVersion": "3",
-        "regionCode": "ID"
-    },
-    {
-        "id": 7,
-        "name": "HyperOS 3.0",
-        "version": "3.0.303.0.WOGRUXM",
-        "androidVersion": "16",
-        "date": "2026-09-18",
-        "downloadUrl": "https://bn.d.miui.com/OS3.0.303.0.WOGRUXM/tanzanite_ru_global_images_OS3.0.303.0.WOGRUXM_20260918.0000.00_16.0_ru_ef19f50dd3.tgz",
-        "size": "8.59 GB",
-        "region": "Russia",
-        "hyperosVersion": "3",
-        "regionCode": "RU"
-    },
-    {
-        "id": 8,
-        "name": "HyperOS 3.0",
         "version": "3.0.305.0.WOGMIXM",
         "androidVersion": "16",
         "date": "2026-09-14",
