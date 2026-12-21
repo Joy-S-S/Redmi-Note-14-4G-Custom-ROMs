@@ -58,17 +58,5 @@
         "region": "LatinAmerica",
         "hyperosVersion": "3",
         "regionCode": "LA"
-    },
-    {
-        "id": 6,
-        "name": "HyperOS 3.0",
-        "version": "3.0.305.0.WOGMIXM",
-        "androidVersion": "16",
-        "date": "2026-09-14",
-        "downloadUrl": "https://bn.d.miui.com/OS3.0.305.0.WOGMIXM/tanzanite_global_images_OS3.0.305.0.WOGMIXM_20260914.0000.00_16.0_global_f30e8da8b4.tgz",
-        "size": "8.61 GB",
-        "region": "Global",
-        "hyperosVersion": "3",
-        "regionCode": "GL"
     }
 ]
